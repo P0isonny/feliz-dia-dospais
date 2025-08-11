@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>💖 Te amo pai 💖</title>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to top right, #ffe6f0, #fff0f5);
+      font-family: 'Quicksand', sans-serif;
+      text-align: center;
+      overflow: hidden;
+    }
+    .container {
+      padding: 30px 20px;
+    }
+    h1 {
+      font-family: 'Pacifico', cursive;
+      font-size: 3em;
+      color: #ff69b4;
+      margin-bottom: 10px;
+    }
+    .sub {
+      font-size: 1.3em;
+      color: #ff1493;
+      margin-bottom: 20px;
+    }
+    .foto {
+      max-width: 300px;
+      border-radius: 20px;
+      box-shadow: 0 0 20px #ffc0cb;
+      border: 5px solid #fff;
+    }
+    .hearts {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+    .heart {
+      position: absolute;
+      top: 100%;
+      font-size: 2rem;
+      animation: subir 4s ease-in infinite;
+      color: #ff69b4;
+      opacity: 0.8;
+    }
+    @keyframes subir {
+      0% { transform: translateY(0); opacity: 0.8; }
+      100% { transform: translateY(-100vh); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>💖 Feliz dia dos pais 💖</h1>
+    <p class="sub">Eu te amo, pai! Hoje é o seu dia, obrigada por tudo que o senhor me proporcionou.</p>
+    <img class="foto" src="https://photos.fife.usercontent.google.com/pw/AP1GczML3HbnI-Zf44IFcBRDPwtB81eKH5lASbuRng__mfuTyQcihTu_v53Nqg=w664-h885-s-no-gm?authuser=0" alt="Foto fofa"/>
+  </div>
+  <div class="hearts">
+    <div class="heart" style="left:10%;">💖</div>
+    <div class="heart" style="left:30%;">💘</div>
+    <div class="heart" style="left:50%;">💕</div>
+    <div class="heart" style="left:70%;">💞</div>
+    <div class="heart" style="left:90%;">💓</div>
+  </div>
+</body>
+</html>
